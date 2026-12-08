@@ -1,0 +1,29 @@
+# Local .terraform directories and cache
+**/.terraform/*
+
+# State files and transient lock info (contain sensitive data)
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+
+# Crash logs, variable/secret files, and local overrides
+crash.log
+*.tfvars
+*.tfvars.json
+*.auto.tfvars
+override.tf
+*_override.tf
+
+# Execution plans, CLI configuration, and graph outputs
+*.tfplan
+plan.out
+.terraformrc
+*.dot
+
+# Environment/credential files and OS/Editor artifacts
+.env
+*.pem
+*.key
+.DS_Store
+.idea/
+.vscode/
