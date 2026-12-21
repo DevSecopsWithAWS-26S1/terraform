@@ -1,0 +1,3 @@
+variable "serverpassword" {
+    type = string
+}
