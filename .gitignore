@@ -2,14 +2,14 @@
 **/.terraform/*
 
 # State files and transient lock info (contain sensitive data)
-# *.tfstate
-# *.tfstate.*
+*.tfstate
+*.tfstate.*
 .terraform.tfstate.lock.info
 
 # Crash logs, variable/secret files, and local overrides
 crash.log
-*.tfvars
-*.tfvars.json
+# *.tfvars
+# *.tfvars.json
 *.auto.tfvars
 override.tf
 *_override.tf
